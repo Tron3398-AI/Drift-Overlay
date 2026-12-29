@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Drift Overlay is a lightweight Hypixel BedWars stats overlay for Windows, macOS, and Linux.">
+    <title>Drift Overlay — Lightweight BedWars Stats Overlay</title>
+    <link rel="icon" href="favicon.svg">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header site-nav">
+      <a class="brand" href="./" aria-label="Drift Overlay home">
+        <img class="brand-mark nav-mark" src="assets/drift-icon.svg" alt="" width="34" height="34" aria-hidden="true">
+        <span>Drift Overlay</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#features">Features</a>
+        <a href="#download">Setup</a>
+        <a href="#trust">Privacy</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Free &amp; open source • Lightweight • Cross-platform</p>
+          <h1 class="hero-wordmark-heading"><img class="brand-wordmark" src="assets/drift-wordmark-flat.svg" alt="Drift Overlay" width="420" height="158"></h1>
+          <p class="lead">Follow your BedWars session from your local game log. Compare two players with manual searches.</p>
+          <div class="actions" aria-label="Project links">
+            <a class="button primary" href="https://github.com/Tron3398-AI/Drift-Overlay">View on GitHub</a>
+            <a class="button" href="#download">Build Drift</a>
+          </div>
+        </div>
+        <div class="mockup" aria-label="Overlay preview">
+          <div class="mockup-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+          <div class="overlay-card">
+            <h3>Sample session</h3>
+            <div class="stat-row"><span>Final K/D</span><strong>3.42</strong></div>
+            <div class="stat-row"><span>Win Rate</span><strong>68%</strong></div>
+            <div class="stat-row"><span>Winstreak</span><strong>12</strong></div>
+            <div class="stat-row"><span>Session Wins</span><strong>7</strong></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="features">
+        <div class="section-heading">
+          <h2>From the lobby to the final bed</h2>
+          <p>Choose a Minecraft log and run /who in game to see the roster.</p>
+        </div>
+        <div class="grid">
+          <article class="card"><h3>Local roster</h3><p>Follow visible players and party members. Names stay local until you search.</p></article>
+          <article class="card"><h3>Session totals</h3><p>See games, wins, losses, finals and beds from the current log session.</p></article>
+          <article class="card"><h3>Movable overlay</h3><p>Choose the columns you care about and toggle the overlay with a shortcut.</p></article>
+        </div>
+      </section>
+      <section class="section" id="download">
+        <div class="download-panel">
+          <h2>Try Drift with a sample match</h2>
+          <p class="lead">The browser demo uses fictional data. Build the desktop app with Rust, Node.js and Tauri for local log watching.</p>
+          <a class="button primary" href="https://github.com/Tron3398-AI/Drift-Overlay#readme">Get started</a>
+        </div>
+      </section>
+      <section class="section" id="trust">
+        <h2>What leaves your device?</h2>
+        <p>Manual search sends the requested name to Minecraft Services and the UUID to Hypixel. Developers supply their own key in their local build. Notes and logs stay on the device.</p>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <p>MIT · Tron3398-AI. Independent of Mojang, Microsoft and Hypixel.</p>
+    </footer>
+  </body>
+</html>
